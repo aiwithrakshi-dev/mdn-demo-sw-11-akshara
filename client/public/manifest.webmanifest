@@ -1,0 +1,24 @@
+{
+  "name": "Akshara — Mother-Tongue Reading & Numeracy Tutor",
+  "short_name": "Akshara",
+  "description": "Offline-first daily reading and numeracy practice for children aged 5 to 9 in Kannada, Hindi and English.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF8EC",
+  "theme_color": "#1E7A4C",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
